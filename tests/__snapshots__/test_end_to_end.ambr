@@ -1,0 +1,231 @@
+# serializer version: 1
+# name: test_mixed_results
+  '''
+  Test Results: nil
+  
+  Total: 4 | ⚠ Errors: 4 
+  
+  ❌ Failed Tests (4)
+    test_error
+      🐛 RuntimeError: Unexpected error occurred
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_mixed.py:48: in test_error
+            ???
+        E   RuntimeError: Unexpected error occurred
+      📤 stdout
+  
+      📢 stderr
+  
+    test_with_output
+      🐛 AssertionError: Test failed after output
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_mixed.py:43: in test_with_output
+            ???
+        E   AssertionError: Test failed after output
+        E   assert False
+      📤 stdout
+        This goes to stdout
+      📢 stderr
+        Error message
+    test_fail_2
+      🐛 AssertionError: 4 is not in the list [1, 2, 3]
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_mixed.py:24: in test_fail_2
+            ???
+        E   AssertionError: 4 is not in the list [1, 2, 3]
+        E   assert 4 in [1, 2, 3]
+      📤 stdout
+  
+      📢 stderr
+  
+    test_fail_1
+      🐛 AssertionError: Math doesn't work that way
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_mixed.py:18: in test_fail_1
+            ???
+        E   AssertionError: Math doesn't work that way
+        E   assert 1 == 2
+      📤 stdout
+  
+      📢 stderr
+  '''
+# ---
+# name: test_parametrized_tests
+  '''
+  Test Results: nil
+  
+  Total: 6 | ⚠ Errors: 6 
+  
+  ❌ Failed Tests (6)
+    test_param_messages[this is a very long message that will be truncated]
+      🐛 AssertionError: Failed with: this is a very long message that will be truncated
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_parametrized.py:17: in test_param_messages
+            ???
+        E   AssertionError: Failed with: this is a very long message that will be truncated
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  
+    test_param_messages[medium length message]
+      🐛 AssertionError: Failed with: medium length message
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_parametrized.py:17: in test_param_messages
+            ???
+        E   AssertionError: Failed with: medium length message
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  
+    test_param_messages[short]
+      🐛 AssertionError: Failed with: short
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_parametrized.py:17: in test_param_messages
+            ???
+        E   AssertionError: Failed with: short
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  
+    test_param_mixed[2]
+      🐛 AssertionError: Test 2: This should fail
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_parametrized.py:9: in test_param_mixed
+            ???
+        E   AssertionError: Test 2: This should fail
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  
+    test_param_mixed[1]
+      🐛 AssertionError: Test 1: This should fail
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_parametrized.py:9: in test_param_mixed
+            ???
+        E   AssertionError: Test 1: This should fail
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  
+    test_param_mixed[0]
+      🐛 AssertionError: Test 0: This should fail
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_parametrized.py:9: in test_param_mixed
+            ???
+        E   AssertionError: Test 0: This should fail
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  '''
+# ---
+# name: test_simple_tests
+  '''
+  Test Results: nil
+  
+  Total: 2 | ⚠ Errors: 2 
+  
+  ❌ Failed Tests (2)
+    test_fail_long_message
+      🐛 AssertionError: This is a very long assertion message that will definitely be truncated in the short test summary info section but should be available in full in the FAILURES section
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_simple.py:15: in test_fail_long_message
+            ???
+        E   AssertionError: This is a very long assertion message that will definitely be truncated in the short test summary info section but should be available in full in the FAILURES section
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  
+    test_fail
+      🐛 AssertionError: This test should fail
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_simple.py:10: in test_fail
+            ???
+        E   AssertionError: This test should fail
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  '''
+# ---
+# name: test_verbosity_quiet
+  '''
+  Test Results: nil
+  
+  Total: 2 | ⚠ Errors: 2 
+  
+  ❌ Failed Tests (2)
+    test_fail_long_message
+      🐛 AssertionError: This is a very long assertion message that will definitely be truncated in the short test summary info section but should be available in full in the FAILURES section
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_simple.py:15: in test_fail_long_message
+            ???
+        E   AssertionError: This is a very long assertion message that will definitely be truncated in the short test summary info section but should be available in full in the FAILURES section
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  
+    test_fail
+      🐛 AssertionError: This test should fail
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_simple.py:10: in test_fail
+            ???
+        E   AssertionError: This test should fail
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  '''
+# ---
+# name: test_verbosity_v
+  '''
+  Test Results: nil
+  
+  Total: 3 | ✓ Passed: 1 ✗ Failed: 2 
+  
+  ❌ Failed Tests (2)
+    ../sample-tests/test_simple.py::test_fail_long_message
+      🐛 AssertionError: This is a very long assertion message that will definitely be truncated in the short test summary info section but should be available in full in the FAILURES section
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_simple.py:15: in test_fail_long_message
+            ???
+        E   AssertionError: This is a very long assertion message that will definitely be truncated in the short test summary info section but should be available in full in the FAILURES section
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  
+    ../sample-tests/test_simple.py::test_fail
+      🐛 AssertionError: This test should fail
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_simple.py:10: in test_fail
+            ???
+        E   AssertionError: This test should fail
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  
+  ✅ Passed Tests (1)
+    ../sample-tests/test_simple.py::test_pass
+  '''
+# ---
+# name: test_verbosity_vv
+  '''
+  Test Results: nil
+  
+  Total: 2 | ⚠ Errors: 2 
+  
+  ❌ Failed Tests (2)
+    test_fail_long_message
+      🐛 AssertionError: This is a very long assertion message that will definitely be truncated in the short test summary info section but should be available in full in the FAILURES section
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_simple.py:15: in test_fail_long_message
+            ???
+        E   AssertionError: This is a very long assertion message that will definitely be truncated in the short test summary info section but should be available in full in the FAILURES section
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  
+    test_fail
+      🐛 AssertionError: This test should fail
+        /Users/chad.crawford/.emacs.d/pytest-mode/tests/sample-tests/test_simple.py:10: in test_fail
+            ???
+        E   AssertionError: This test should fail
+        E   assert False
+      📤 stdout
+  
+      📢 stderr
+  '''
+# ---
