@@ -18,7 +18,7 @@ Generic pytest integration for Emacs with rich test result rendering.
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/pytest-mode.git
+   git clone https://github.com/chadac/pytest-mode.git
    ```
 
 2. Add to your Emacs configuration:
@@ -31,7 +31,7 @@ Generic pytest integration for Emacs with rich test result rendering.
 
 ```elisp
 (use-package pytest-mode
-  :load-path "/path/to/pytest-mode"
+  :vc (:url "https://github.com/chadac/pytest-mode.git")
   :hook (python-mode . pytest-mode)
   :config
   ;; Optional: Enable built-in test completion
