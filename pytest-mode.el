@@ -1,8 +1,9 @@
 ;;; pytest-mode.el --- Generic pytest test runner for Emacs -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2025
+;; Copyright (C) 2025 Chad Crawford
 
-;; Author: Claude
+;; Author: Chad Crawford <chad@cacrawford.org>
+;; URL: https://github.com/chadac/pytest-mode
 ;; Version: 0.1.0
 ;; Package-Requires: ((emacs "27.1"))
 ;; Keywords: tools, testing, python, pytest
